@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+openpyxl
+python-docx
+pdfplumber
+pydantic-settings
+litellm
+pytest
+pytest-mock
+pytest-asyncio
+fpdf2
